@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://talha-portfolio.dev/sitemap.xml

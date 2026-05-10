@@ -1,0 +1,3 @@
+Talha Altaf Resume Placeholder
+
+Replace this file with your real resume PDF and update the href in Resume.jsx if needed.

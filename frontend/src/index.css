@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  @apply bg-slate-950 text-slate-100;
+}
+
+@media (min-width: 768px) {
+  .scroll-snap-page {
+    scroll-snap-type: y mandatory;
+  }
+}
+
+.glass {
+  @apply border border-white/10 bg-slate-900/55 backdrop-blur-xl shadow-glass dark:border-white/10 dark:bg-slate-900/55;
+}
+
+.section-container {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+}
+
+.gradient-bg {
+  background: linear-gradient(-45deg, #312e81, #5b21b6, #0f766e, #0369a1);
+  background-size: 400% 400%;
+}
+
+.parallax-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.parallax-card-inner {
+  transform: translateZ(28px);
+}
