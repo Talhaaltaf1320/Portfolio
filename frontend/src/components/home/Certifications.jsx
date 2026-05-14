@@ -1,6 +1,8 @@
 import SectionHeading from "../common/SectionHeading";
 import { defaultCertifications } from "../../data/portfolioData";
 
+
+
 export default function Certifications({ certifications = defaultCertifications, title, subtitle }) {
   return (
     <section id="certifications" className="section-container py-20">
@@ -16,7 +18,7 @@ export default function Certifications({ certifications = defaultCertifications,
             <div className="mt-3 flex items-center justify-between gap-3">
               <p className="text-xs text-brand-500">{cert.year}</p>
               <a
-                href={cert.downloadUrl || "/certification.txt"}
+                href={cert.downloadUrl || "/certification.pdf"}
                 download
                 className="rounded-md border border-brand-500/40 px-3 py-1.5 text-xs font-medium text-brand-500 transition hover:bg-brand-500 hover:text-white"
               >

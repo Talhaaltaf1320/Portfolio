@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { useTheme } from "../../context/ThemeContext";
+import SplineScene from "../common/SplineScene";
 
 export default function AnimatedBackground() {
   const { theme } = useTheme();
@@ -149,7 +150,7 @@ export default function AnimatedBackground() {
   }, [mouseX, mouseY]);
 
   return (
-    <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+    <div className="fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
       <canvas ref={canvasRef} className="absolute inset-0 opacity-95" />
       <motion.div
         style={{ x, y }}
@@ -176,6 +177,17 @@ export default function AnimatedBackground() {
             : "bg-[radial-gradient(circle_at_20%_30%,rgba(124,58,237,0.14),transparent_34%),radial-gradient(circle_at_80%_70%,rgba(14,165,233,0.12),transparent_38%)]"
         }`}
       />
+      <div className="absolute inset-0" style={{ pointerEvents: "all" }}>
+        <SplineScene
+          url="https://prod.spline.design/bvhr7YQSivbYmS03/scene.splinecode"
+          className="h-full w-full"
+        />
+        <div
+          className="absolute bottom-0 right-0 h-10 w-48 bg-slate-950"
+          aria-hidden="true"
+          style={{ pointerEvents: "none" }}
+        />
+      </div>
     </div>
   );
 }

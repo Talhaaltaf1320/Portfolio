@@ -14,7 +14,7 @@ export const defaultCertifications = [
     title: "Full Stack Development Certification",
     issuer: "NexSkill, Arfa Kareem Tower",
     year: "2024",
-    downloadUrl: "/certification.txt",
+    downloadUrl: "/certification.pdf",
   },
 ];
 

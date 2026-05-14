@@ -1,10 +1,11 @@
-import { Github, Linkedin, Mail, Phone } from "lucide-react";
+import { Github, Linkedin, Mail, Phone, Instagram } from "lucide-react";
 
 const links = [
-  { href: "https://www.linkedin.com", icon: Linkedin, label: "LinkedIn" },
-  { href: "https://github.com", icon: Github, label: "GitHub" },
-  { href: "mailto:talha@example.com", icon: Mail, label: "Email" },
-  { href: "tel:+920000000000", icon: Phone, label: "Phone" },
+  { href: "https://www.linkedin.com/in/Talha--Altaf", icon: Linkedin, label: "LinkedIn" },
+  { href: "https://github.com/Talhaaltaf1320", icon: Github, label: "GitHub" },
+  { href: "https://instagram.com/talhah683", icon: Instagram, label: "Instagram" },
+  { href: "mailto:talha.altaf1320@gmail.com", icon: Mail, label: "Email" },
+  { href: "tel:+923104980736", icon: Phone, label: "Phone" },
 ];
 
 export default function SocialLinks() {
