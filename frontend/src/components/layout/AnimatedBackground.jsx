@@ -182,11 +182,6 @@ export default function AnimatedBackground() {
           url="https://prod.spline.design/bvhr7YQSivbYmS03/scene.splinecode"
           className="h-full w-full"
         />
-        <div
-          className="absolute bottom-0 right-0 h-10 w-48 bg-slate-950"
-          aria-hidden="true"
-          style={{ pointerEvents: "none" }}
-        />
       </div>
     </div>
   );
